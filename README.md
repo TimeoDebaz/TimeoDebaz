@@ -33,7 +33,7 @@ un endroit où les pétales tombent, où les lanternes brillent et où mes proje
 <img src="assets/japan-passport.svg" alt="Carte de membre façon passeport — TimeoDebaz, Japan Dream World, exploration numérique, destination Japan" width="85%"/>
 
 <!-- ✏️ Pour personnaliser la carte : ouvre assets/japan-passport.svg et modifie les lignes
-     NATIONALITÉ (actuellement « NON RENSEIGNÉE ») et PASSION (actuellement « À PERSONNALISER »). -->
+     PASSION (actuellement « INFORMATICIEN»). -->
 
 <img src="assets/japanese-divider.svg" alt="" width="100%"/>
 
